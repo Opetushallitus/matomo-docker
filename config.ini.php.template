@@ -8,8 +8,10 @@ dbname = "${MATOMO_DATABASE_DBNAME}"
 tables_prefix = "${MATOMO_DATABASE_TABLES_PREFIX}"
 schema = "${MATOMO_DATABASE_SCHEMA}"
 charset = "${MATOMO_DATABASE_CHARSET}"
+collation = "${MATOMO_DATABASE_COLLATION}"
 
 [General]
+force_ssl = "${MATOMO_GENERAL_FORCE_SSL}"
 noreply_email_name = "${MATOMO_GENERAL_NOREPLY_EMAIL_NAME}"
 proxy_client_headers[] = "${MATOMO_GENERAL_PROXY_CLIENT_HEADERS}"
 salt = "${MATOMO_GENERAL_SALT}"
