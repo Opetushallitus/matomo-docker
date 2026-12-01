@@ -12,10 +12,12 @@ collation = "${MATOMO_DATABASE_COLLATION}"
 
 [General]
 force_ssl = "${MATOMO_GENERAL_FORCE_SSL}"
-noreply_email_name = "${MATOMO_GENERAL_NOREPLY_EMAIL_NAME}"
+assume_secure_protocol = "${MATOMO_GENERAL_ASSUME_SECURE_PROTOCOL}"
 proxy_client_headers[] = "${MATOMO_GENERAL_PROXY_CLIENT_HEADERS}"
+proxy_host_headers[] = "${MATOMO_GENERAL_PROXY_HOST_HEADERS}"
 salt = "${MATOMO_GENERAL_SALT}"
 trusted_hosts[] = "${MATOMO_GENERAL_TRUSTED_HOSTS}"
+noreply_email_name = "${MATOMO_GENERAL_NOREPLY_EMAIL_NAME}"
 feedback_email_address="none"
 
 [mail]
